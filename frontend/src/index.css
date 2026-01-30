@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Poppins', Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #1f2937;
+  background-color: #f9fafb;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html.dark {
+  color-scheme: dark;
+  background-color: #030712;
+}
+
+html.dark,
+html.dark body {
+  color: #ffffff;
+  background-color: #030712;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  @apply transition-colors duration-300 bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-white;
+}
+
+#root {
+  min-height: 100vh;
+  @apply bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-white;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 via-emerald-500 to-accent-600;
+  }
+  
+  .dark .text-gradient {
+    @apply bg-gradient-to-r from-primary-400 via-emerald-300 to-accent-400;
+  }
+  
+  .glass-effect {
+    @apply bg-white/95 text-gray-900 backdrop-blur-xl shadow-xl border border-gray-200/50;
+  }
+  
+  .dark .glass-effect {
+    @apply bg-gray-900/95 text-white border-gray-700/50;
+  }
+  
+  .card-effect {
+    @apply bg-white text-gray-900 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-all duration-300;
+  }
+  
+  .dark .card-effect {
+    @apply bg-gray-900 text-white border-gray-700 hover:border-primary-500/50;
+  }
+  
+  .shadow-glow {
+    box-shadow: 0 4px 20px rgba(20, 72, 53, 0.15);
+  }
+  
+  .dark .shadow-glow {
+    box-shadow: 0 4px 30px rgba(20, 72, 53, 0.3);
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-gray-50 via-primary-50/30 to-emerald-50/30 text-gray-900;
+  }
+  
+  .dark .gradient-bg {
+    @apply bg-gradient-to-br from-gray-950 via-gray-900 to-gray-950 text-white;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border-2 border-gray-300 rounded-xl 
+           focus:ring-2 focus:ring-primary-500 focus:border-primary-500 
+           transition-all duration-300 outline-none text-gray-900;
+  }
+  
+  .dark .input-field {
+    @apply bg-gray-800 border-gray-700 text-white 
+           focus:border-primary-500 placeholder:text-gray-400;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl font-semibold shadow-lg 
+           bg-gradient-to-r from-primary-600 to-emerald-600 
+           text-white hover:shadow-glow 
+           disabled:opacity-50 disabled:cursor-not-allowed 
+           transition-all duration-300;
+  }
+  
+  .dark .btn-primary {
+    @apply from-primary-500 to-emerald-500 text-white;
+  }
+}

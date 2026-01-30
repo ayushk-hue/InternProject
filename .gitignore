@@ -1,0 +1,4 @@
+# H2 Database Files (local development data)
+/backend/data/
+*.mv.db
+*.trace.db

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-white p-8">
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl font-bold mb-6">Dark Mode Test Page</h1>
+        
+        <div class="mb-6">
+            <button 
+                onclick="toggleDark()"
+                class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+            >
+                Toggle Dark Mode
+            </button>
+        </div>
+
+        <div class="grid gap-4">
+            <!-- Card 1 -->
+            <div class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white p-6 rounded-xl border-2 border-gray-200 dark:border-gray-700">
+                <h2 class="text-2xl font-bold mb-2">Card with Text</h2>
+                <p class="text-gray-600 dark:text-gray-300">
+                    This text should be white in dark mode and dark in light mode.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white dark:bg-gray-900 p-6 rounded-xl border-2 border-gray-200 dark:border-gray-700">
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Form Example</h3>
+                <input 
+                    type="text" 
+                    placeholder="Test input"
+                    class="w-full px-4 py-2 bg-white dark:bg-gray-800 border-2 border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white placeholder:text-gray-500"
+                />
+            </div>
+
+            <!-- Status -->
+            <div class="bg-white dark:bg-gray-900 p-6 rounded-xl border-2 border-gray-200 dark:border-gray-700">
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Current Mode:</h3>
+                <p id="mode-status" class="text-2xl font-bold"></p>
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+                    HTML class: <code id="html-class" class="bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded"></code>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function updateStatus() {
+            const isDark = document.documentElement.classList.contains('dark');
+            const statusEl = document.getElementById('mode-status');
+            const classEl = document.getElementById('html-class');
+            
+            if (isDark) {
+                statusEl.textContent = '🌙 Dark Mode Active';
+                statusEl.className = 'text-2xl font-bold text-blue-400';
+            } else {
+                statusEl.textContent = '☀️ Light Mode Active';
+                statusEl.className = 'text-2xl font-bold text-yellow-600';
+            }
+            
+            classEl.textContent = document.documentElement.className || 'none';
+        }
+
+        function toggleDark() {
+            document.documentElement.classList.toggle('dark');
+            updateStatus();
+        }
+
+        // Initialize
+        updateStatus();
+    </script>
+</body>
+</html>

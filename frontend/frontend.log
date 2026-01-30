@@ -1,0 +1,581 @@
+
+> finance-manager-ui@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 99 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+4:06:58 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+4:07:03 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+4:07:07 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+4:07:17 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+4:08:15 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:08:28 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:08:53 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:12:35 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:21:07 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:21:20 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:21:34 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:21:51 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:21:56 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:24:01 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:24:25 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:24:30 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:27:52 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:49:39 PM [vite] page reload tailwind.config.js
+4:49:48 PM [vite] hmr update /src/index.css
+4:50:06 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:50:10 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:50:23 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:50:27 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:50:37 PM [vite] hmr update /src/App.tsx, /src/index.css
+4:50:43 PM [vite] hmr update /src/App.tsx, /src/index.css
+4:50:47 PM [vite] hmr update /src/App.tsx, /src/index.css
+4:51:08 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+4:51:25 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:28 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:32 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:40 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:45 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:50 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:51:54 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:52:03 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:52:06 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:52:11 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:52:21 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:52:25 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:52:29 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:52:33 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:52:37 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:52:58 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:53:03 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:53:07 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:53:11 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:53:14 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:53:18 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:55:06 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:55:06 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:55:06 PM [vite] hmr update /src/App.tsx, /src/index.css
+4:56:49 PM [vite] hmr update /src/index.css
+4:56:52 PM [vite] hmr update /src/index.css
+4:56:55 PM [vite] hmr update /src/index.css
+4:57:03 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+4:57:07 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+4:57:11 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+4:57:13 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+4:57:22 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:26 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:30 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:34 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:39 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:44 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:50 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:53 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:56 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:57:58 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:58:02 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:58:05 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+4:58:14 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:18 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:22 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:25 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:29 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:36 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:45 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+4:58:55 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:58:59 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:03 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:07 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:11 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:16 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:21 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:24 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:26 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+4:59:40 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:59:43 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+4:59:46 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:02:09 PM [vite] hmr update /src/index.css
+5:02:26 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+5:02:37 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:02:45 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:02:55 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:02:59 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:03:06 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:03:09 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:03:21 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:25 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:29 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:33 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:38 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:42 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:03:58 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:01 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:06 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:09 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:14 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:17 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:19 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:22 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:04:31 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:04:34 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:04:37 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:04:41 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:04:44 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:04:49 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:12:07 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:12:07 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:13:51 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:13:57 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:14:03 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:14:15 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:14:21 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:14:25 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:14:50 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:14:55 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:14:59 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:03 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:06 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:10 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:14 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:33 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:38 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:42 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:15:45 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:16:07 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:16:11 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:16:16 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:16:21 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:17:58 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:17:58 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:19:33 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:19:43 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:19:47 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:19:52 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:20:06 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:20:10 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:20:11 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:15 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:19 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:24 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:31 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:35 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:39 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:50 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:54 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:20:58 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:02 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:18 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:22 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:26 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:31 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:35 PM [vite] hmr update /src/pages/TransactionsPage.tsx, /src/index.css
+5:21:39 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:22:46 PM [vite] hmr update /src/pages/MakerDashboard.tsx, /src/index.css
+5:22:46 PM [vite] hmr update /src/pages/CheckerDashboard.tsx, /src/index.css
+5:24:21 PM [vite] hmr update /src/index.css
+5:24:28 PM [vite] hmr update /src/index.css
+5:24:36 PM [vite] hmr update /src/index.css
+5:27:58 PM [vite] hmr update /src/index.css
+5:28:07 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+5:28:09 PM [vite] hmr update /src/components/common/Navbar.tsx, /src/index.css
+5:28:11 PM [vite] hmr update /src/index.css
+5:28:11 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+5:28:11 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+5:28:14 PM [vite] hmr update /src/index.css
+5:28:14 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:28:14 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:28:17 PM [vite] hmr update /src/index.css
+5:28:17 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+5:28:17 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+5:30:53 PM [vite] Pre-transform error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+5:30:53 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:30:55 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:31:11 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:31:11 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:31:50 PM [vite] page reload public/test-dark-mode.html
+5:31:50 PM [vite] page reload public/test-dark-mode.html
+5:32:04 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:06 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:08 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:09 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:10 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:10 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:15 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:32:16 PM [vite] Internal server error: [postcss] /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:5: The `bg-gray-900/98` class does not exist. If `bg-gray-900/98` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /Users/ayush.kumar/Desktop/InternProject/frontend/src/index.css:55:4
+  53 |    
+  54 |    .dark .glass-effect {
+  55 |      @apply bg-gray-900/98 text-white border-gray-700/50;
+     |      ^
+  56 |    }
+  57 |    
+      at Input.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/ayush.kumar/Desktop/InternProject/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+5:33:47 PM [vite] hmr update /src/index.css
+5:33:51 PM [vite] hmr update /src/index.css
+5:36:15 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+5:36:33 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:36:40 PM [vite] hmr update /src/App.tsx, /src/index.css
+5:38:17 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+5:38:24 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:38:53 PM [vite] hmr update /src/App.tsx, /src/index.css
+5:39:19 PM [vite] hmr update /src/components/common/Layout.tsx, /src/index.css
+5:39:23 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:39:25 PM [vite] hmr update /src/index.css
+5:47:47 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:47:55 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:48:05 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:53:44 PM [vite] hmr update /src/index.css
+5:54:02 PM [vite] hmr update /src/index.css
+5:54:10 PM [vite] hmr update /src/pages/LoginPage.tsx, /src/index.css
+5:54:27 PM [vite] page reload public/test-dark-simple.html
+5:54:27 PM [vite] page reload public/test-dark-simple.html
